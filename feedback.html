@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Maharashtra Tourism Feedback Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+        }
+        
+        .container {
+            width: 400px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px gray;
+        }
+        
+        h2 {
+            text-align: center;
+            color: #cc5500;
+        }
+        
+        label {
+            font-weight: bold;
+        }
+        
+        input,
+        select,
+        textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+        }
+        
+        button {
+            padding: 10px 15px;
+            background-color: #ff6600;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+        
+        button:hover {
+            background-color: #e65c00;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>Maharashtra Tourism Feedback</h2>
+
+        <form>
+            <label>Full Name:</label>
+            <input type="text" name="name" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" placeholder="Enter your email">
+
+            <label>City:</label>
+            <input type="text" name="city" placeholder="Your city">
+
+            </select>
+
+            <label>Rating:</label>
+            <select name="rating">
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select>
+
+            <label>Your Feedback:</label>
+            <textarea rows="4" placeholder="Write your feedback here"></textarea>
+
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>
